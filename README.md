@@ -1,15 +1,15 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:1CB5E0&height=230&section=header&text=Sheikh%20Sabbir%20Ahmad&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Web%20Engineer%20🚀&descSize=22&descAlignY=58&animation=fadeIn&fontColor=ffffff" alt="Sheikh Sabbir Ahmad"/> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:1CB5E0&height=230&section=header&text=Sheikh%20Sabbir%20Ahmad&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20🚀&descSize=22&descAlignY=58&animation=fadeIn&fontColor=ffffff" alt="Sheikh Sabbir Ahmad"/> </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Hello+There!+👋;Welcome+to+my+profile!;I'm+Sheikh+Sabbir+Ahmad.;Full+Stack+Web+Engineer;Nice+to+meet+you!+😊;Always+learning+new+things!+🚀">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Hello+There!+👋;Welcome+to+my+profile!;I'm+Sheikh+Sabbir+Ahmad.;Full+Stack+Web+Developer;Nice+to+meet+you!+😊;Always+learning+new+things!+🚀">
 </p>
 
 <p align="center">────────────────────────────────────────────────────────</p>
 
 <div align="center">
   <strong>
-    👨‍💻 CSE Student | Full Stack Web Engineer <br>
+    👨‍💻 CSE Student | Full Stack Web Developer <br>
     🚀 Skilled in JavaScript, React.js & Tailwind CSS <br>
     ⚡ Building High-Performance Microservices & Scalable Web Applications <br>
     📚 Currently Learning: MongoDB & PostgreSQL | Passionate about Modern Web Technologies 🌍
@@ -63,7 +63,7 @@
 ```javascript
 const sheikhSabbir = {
   pronouns: "he/him",
-  role: "CSE Student | Full Stack Web Engineer",
+  role: "CSE Student | Full Stack Web Developer",
   code: ["JavaScript", "TypeScript", "HTML", "CSS", "Tailwind CSS"],
   tools: ["React", "Next.js", "Node.js", "Styled-Components"],
   architecture: ["design system pattern"],
