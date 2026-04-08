@@ -1,17 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving
-  &color=0:141E30,50:243B55,100:1CB5E0
-  &height=230
-  &section=header
-  &text=Sheikh%20Sabbir%20Ahmad
-  &fontSize=42
-  &fontAlignY=38
-  &desc=Full%20Stack%20Web%20Engineer%20🚀
-  &descSize=22
-  &descAlignY=58
-  &animation=fadeIn
-  &fontColor=ffffff"/>
-</p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:1CB5E0&height=230&section=header&text=Sheikh%20Sabbir%20Ahmad&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Web%20Engineer%20🚀&descSize=22&descAlignY=58&animation=fadeIn&fontColor=ffffff" alt="Sheikh Sabbir Ahmad"/> </p>
 
 <!-- Typing Animation -->
 <p align="center">
