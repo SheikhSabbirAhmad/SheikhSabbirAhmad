@@ -1,18 +1,19 @@
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:1CB5E0&height=230&section=header&text=Sheikh%20Sabbir%20Ahmad&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20🚀&descSize=22&descAlignY=58&animation=fadeIn&fontColor=ffffff" alt="Sheikh Sabbir Ahmad"/> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:1CB5E0&height=230&section=header&text=Sheikh%20Sabbir%20Ahmad&fontSize=42&fontAlignY=38&desc=Full%20Stack%20Developer%20🚀&descSize=22&descAlignY=58&animation=fadeIn&fontColor=ffffff" alt="Sheikh Sabbir Ahmad"/> </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Hello+There!+👋;Welcome+to+my+profile!;I'm+Sheikh+Sabbir+Ahmad.;Full+Stack+Web+Developer;Nice+to+meet+you!+😊;Always+learning+new+things!+🚀">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=32&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=720&lines=Hello+There!+👋;Welcome+to+my+profile!;I'm+Sheikh+Sabbir+Ahmad.;Full+Stack+Developer;Nice+to+meet+you!+😊;Always+learning+new+things!+🚀">
 </p>
 
 <p align="center">────────────────────────────────────────────────────────</p>
 
 <div align="center">
   <strong>
-    👨‍💻 CSE Student | Full Stack Web Developer <br>
-    🚀 Skilled in JavaScript, React.js & Tailwind CSS <br>
-    ⚡ Building High-Performance Microservices & Scalable Web Applications <br>
-    📚 Currently Learning: MongoDB & PostgreSQL | Passionate about Modern Web Technologies 🌍
+    👨‍💻 Final-Year CSE Student | Full Stack Developer <br>
+    🚀 Skilled in JavaScript (ES6+), React.js, Next.js,  Node.js, Express.js & MongoDB <br>
+    ⚡  Building Scalable, Secure & User-Centric Web Applications from Frontend to Backend <br>
+    🛠️ Strong Foundation in Modern JavaScript Ecosystem, Version Control & Deployment Workflows <br>
+
   </strong>
 </div>
 
@@ -23,16 +24,24 @@
 
 <img align="right" alt="coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-- 🔭 **I’m Currently working with:** JavaScript, Tailwind CSS & React  
-- 🌱 **I’m currently exploring:** Node.js, Express, MongoDB & SQL  
-- 💬 **Ask me about:** JavaScript, Tailwind CSS, React  
-- ⚡ **Fun fact:** I love building innovative and scalable web applications 😎  
-- 📫 **Reach me:** ahmadsabbir2712@gmail.com 
+* 🔭 **Currently Working With:** React.js, Next.js, JavaScript, Node.js, Express.js, MongoDB & Modern Web Technologies
 
-**My Absolute Favorites:**  
-💻 Exploring modern technologies and crafting high-performance applications  
-🍕 Attending tech meetups, hackathons & community events  
-🌍 Passionate about building solutions that impact people globally
+* 🌱 **Currently Exploring:** Scalable Backend Systems, Cloud Deployment & Software Architecture
+
+* 💬 **Ask Me About:** Full-Stack Development, JavaScript, React.js, Next.js, Node.js & MongoDB
+
+* ⚡ **Fun Fact:** Passionate about building high-performance web applications that solve real-world problems
+
+* 📫 **Reach Me At:** [ahmadsabbir2712@gmail.com](mailto:ahmadsabbir2712@gmail.com)
+ 
+
+### **My Absolute Favorites**
+
+💻 Building modern, scalable, and user-centric web applications <br>
+🚀 Exploring emerging technologies and best practices in software development <br>
+📚 Continuous learning, problem-solving, and improving engineering skills <br>
+🌍 Creating impactful digital solutions that reach and benefit people worldwide
+
 
 ---
 
@@ -40,7 +49,7 @@
 
 ### 👨‍💻 Languages & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,mongodb,python,git,github,c,cpp,java,tailwind" />
+  <img src="https://skillicons.dev/icons?i=js,react,nextjs,nodejs,express,mongodb,ts,python,git,github,vscode,vercel,postman,tailwind" />
 </p>
 
 ---
@@ -61,11 +70,11 @@
 
 
 ```javascript
-const sheikhSabbir = {
+const sheikhSabbirAhmad = {
   pronouns: "he/him",
-  role: "CSE Student | Full Stack Web Developer",
-  code: ["JavaScript", "TypeScript", "HTML", "CSS", "Tailwind CSS"],
-  tools: ["React", "Next.js", "Node.js", "Styled-Components"],
+  role: "Final-Year CSE Student | Full Stack Developer",
+  code: ["JavaScript", "TypeScript", "React.js", "Next.js", "Node.js", "Express.js"],
+  tools: ["Git", "GitHub", "VS Code", "Vercel", "Render", "Postman"],
   architecture: ["design system pattern"],
   techCommunities: {
     coorganizer: "Bangladesh University of Business and Technology (BUBT)",
